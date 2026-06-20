@@ -1,0 +1,34 @@
+PROJETO: SISTEMA DE CONTROLE DE ESTOQUE PARA MERCADO
+
+Equipe:
+- Fernando Henrique de Amorim
+- Ryhan Camilo Campos
+- Dylan Henrique de Almeida Sousa
+
+Disciplina:
+Orientação a Objetos com Python
+
+Descrição:
+Este projeto é uma versão simples de um sistema de controle de estoque para mercado.
+Ele foi feito em Python puro, em apenas um arquivo, usando Programação Orientada a Objetos.
+
+O sistema possui:
+- Classe Produto
+- Classe Estoque
+- Cadastro de produtos
+- Listagem de produtos
+- Busca por nome
+- Entrada de mercadoria
+- Saída de mercadoria
+- Alerta de estoque baixo
+- Relatório geral
+- Texto "Sobre o projeto" com a explicação da equipe
+
+Como executar:
+1. Abra a pasta do projeto no terminal.
+2. Rode o comando:
+
+python controle_estoque_mercado.py
+
+Observação:
+O sistema já vem com alguns produtos de teste cadastrados automaticamente.
